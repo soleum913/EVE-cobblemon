@@ -212,7 +212,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = FTB 퀘스트 (단축키 I)
+  description = FTB 퀘스트
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_quest.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_quest_hover.png
   transparent_background = false
@@ -221,7 +221,7 @@ element {
   button_element_executable_block_identifier = eve-btn-quest-script
   [executable_block:eve-btn-quest-script][type:generic] = [executables:eve-btn-quest-a1;eve-btn-quest-a2;]
   [executable_action_instance:eve-btn-quest-a1][action_type:closegui] = 
-  [executable_action_instance:eve-btn-quest-a2][action_type:mimic_keybind] = key.ftbquests.quests
+  [executable_action_instance:eve-btn-quest-a2][action_type:sendmessage] = /ftbquests open_book
   navigatable = true
   widget_active_state_requirement_container_identifier = eve-btn-quest-active
   [loading_requirement_container_meta:eve-btn-quest-active] = [groups:][instances:]
@@ -249,7 +249,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = FTB 팀 (단축키 T)
+  description = FTB 팀
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_team.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_team_hover.png
   transparent_background = false
@@ -286,7 +286,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = FTB Chunks 지도 (단축키 Y)
+  description = FTB Chunks 지도 (단축키 K)
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_claim.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_claim_hover.png
   transparent_background = false

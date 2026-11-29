@@ -274,7 +274,7 @@ hash = "0791802f8643f6ead2dbeba30abced98af74fd43205705e308c795cd4e565b28"
 
 [[files]]
 file = "config/fancymenu/customization/eve_menu_layout.txt"
-hash = "efebff102b4666271a1f690b68273fecdcb0bfb2bbea2812294349c3a7e3c91a"
+hash = "951e0c1a3034ac9653ee66dbc5a5990606ec5f32b790119ce99672c44a61a45f"
 
 [[files]]
 file = "config/fancymenu/customization/pause_screen_layout.txt"
@@ -762,7 +762,7 @@ hash = "31f921dd0fc7860725e6111019afb34134e16d969842d845677b0cdc706f113a"
 
 [[files]]
 file = "global_packs/required_resources/EVE_resources.zip"
-hash = "3f03a91ab7440fbd81a00f05e8d727031070db1e6916a943601ded245664058d"
+hash = "2b3942907d3df4d41e1bd4d841cf62809be7d452a67564cabc765b5a77f27afc"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"

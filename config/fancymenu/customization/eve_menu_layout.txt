@@ -101,7 +101,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = 스폰 지점으로 이동 (/spawn)
+  description = 스폰 지점으로 이동 (1분에 한 번, 3초 뒤)
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_spawn.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_spawn_hover.png
   transparent_background = false
@@ -110,7 +110,7 @@ element {
   button_element_executable_block_identifier = eve-btn-spawn-script
   [executable_block:eve-btn-spawn-script][type:generic] = [executables:eve-btn-spawn-a1;eve-btn-spawn-a2;]
   [executable_action_instance:eve-btn-spawn-a1][action_type:closegui] = 
-  [executable_action_instance:eve-btn-spawn-a2][action_type:sendmessage] = /spawn
+  [executable_action_instance:eve-btn-spawn-a2][action_type:sendmessage] = /trigger eve_warp set 1
   navigatable = true
   widget_active_state_requirement_container_identifier = eve-btn-spawn-active
   [loading_requirement_container_meta:eve-btn-spawn-active] = [groups:][instances:]
@@ -138,7 +138,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = 야생 무작위 위치로 이동 (/rtp)
+  description = 야생 무작위 위치로 이동 (1분에 한 번, 3초 뒤)
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_wild.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_wild_hover.png
   transparent_background = false
@@ -147,7 +147,7 @@ element {
   button_element_executable_block_identifier = eve-btn-wild-script
   [executable_block:eve-btn-wild-script][type:generic] = [executables:eve-btn-wild-a1;eve-btn-wild-a2;]
   [executable_action_instance:eve-btn-wild-a1][action_type:closegui] = 
-  [executable_action_instance:eve-btn-wild-a2][action_type:sendmessage] = /rtp
+  [executable_action_instance:eve-btn-wild-a2][action_type:sendmessage] = /trigger eve_warp set 3
   navigatable = true
   widget_active_state_requirement_container_identifier = eve-btn-wild-active
   [loading_requirement_container_meta:eve-btn-wild-active] = [groups:][instances:]
@@ -175,7 +175,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = 거주 구역으로 이동 (/warp tp residence)
+  description = 거주 구역으로 이동 (1분에 한 번, 3초 뒤)
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_res.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_res_hover.png
   transparent_background = false
@@ -184,7 +184,7 @@ element {
   button_element_executable_block_identifier = eve-btn-res-script
   [executable_block:eve-btn-res-script][type:generic] = [executables:eve-btn-res-a1;eve-btn-res-a2;]
   [executable_action_instance:eve-btn-res-a1][action_type:closegui] = 
-  [executable_action_instance:eve-btn-res-a2][action_type:sendmessage] = /warp tp residence
+  [executable_action_instance:eve-btn-res-a2][action_type:sendmessage] = /trigger eve_warp set 2
   navigatable = true
   widget_active_state_requirement_container_identifier = eve-btn-res-active
   [loading_requirement_container_meta:eve-btn-res-active] = [groups:][instances:]

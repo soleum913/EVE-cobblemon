@@ -170,7 +170,7 @@ hash = "b713daada4df9353befa0b3bb7989c5a474eba97fe323833ac886ec7479ccd78"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "0d79a490a6ec050f241f9aae2f9a437d86c37aab3a7028c64dd3eb961ec431b0"
+hash = "a6239520e73ac539e90d40763ebd9dc30b626d33c398cd497f0858a90d668ac9"
 
 [[files]]
 file = "config/entityculling.json"
@@ -274,7 +274,7 @@ hash = "0791802f8643f6ead2dbeba30abced98af74fd43205705e308c795cd4e565b28"
 
 [[files]]
 file = "config/fancymenu/customization/eve_menu_layout.txt"
-hash = "829cb5eecb00ed8f82a98a80fbde06bb1826225406be4b6697166c19ef562017"
+hash = "862ca52a9a046c492bd08b1cab9c949d9e5169a0c957c87be6936ad89657134e"
 
 [[files]]
 file = "config/fancymenu/customization/pause_screen_layout.txt"
@@ -446,7 +446,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/litematica.json"
-hash = "999efc03fc066249c8e231ebe1b6c7008fb9dbd6eada1bd6c378ae3d8ee3914f"
+hash = "db3c0e8668921c43de0299456d4fdaf01e706c293b7796f1f543285d678dbed3"
 
 [[files]]
 file = "config/litematica/litematica_localhost.json"

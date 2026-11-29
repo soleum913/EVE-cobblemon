@@ -151,7 +151,7 @@
       "keys": ""
     },
     "openGuiMainMenu": {
-      "keys": "N"
+      "keys": "COMMA"
     },
     "openGuiMaterialList": {
       "keys": "M,L"

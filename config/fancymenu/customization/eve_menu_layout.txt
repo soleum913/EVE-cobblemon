@@ -175,7 +175,7 @@ element {
   layer_hidden_in_editor = false
   base_opacity = 1.0
   label =
-  description = 거주 구역으로 이동 (/warp residence)
+  description = 거주 구역으로 이동 (/warp tp residence)
   backgroundnormal = [source:local]/config/fancymenu/assets/eve_menu/eve_card_res.png
   backgroundhovered = [source:local]/config/fancymenu/assets/eve_menu/eve_card_res_hover.png
   transparent_background = false
@@ -184,7 +184,7 @@ element {
   button_element_executable_block_identifier = eve-btn-res-script
   [executable_block:eve-btn-res-script][type:generic] = [executables:eve-btn-res-a1;eve-btn-res-a2;]
   [executable_action_instance:eve-btn-res-a1][action_type:closegui] = 
-  [executable_action_instance:eve-btn-res-a2][action_type:sendmessage] = /warp residence
+  [executable_action_instance:eve-btn-res-a2][action_type:sendmessage] = /warp tp residence
   navigatable = true
   widget_active_state_requirement_container_identifier = eve-btn-res-active
   [loading_requirement_container_meta:eve-btn-res-active] = [groups:][instances:]

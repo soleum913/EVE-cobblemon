@@ -762,7 +762,7 @@ hash = "31f921dd0fc7860725e6111019afb34134e16d969842d845677b0cdc706f113a"
 
 [[files]]
 file = "global_packs/required_resources/EVE_resources.zip"
-hash = "5319b303fad6225539093c60a1efd35e63d544d06214ef51ec82c99416c5dfe9"
+hash = "f7e9398e2e1fa9320dfba2795b9c4004e54310cd6255c36cc241751d8a108a56"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"

@@ -76,7 +76,7 @@ key_key.ftbquests.gui_quest_panel.add_page_break:key.keyboard.unknown
 key_key.ftbquests.gui_quest_panel.add_line:key.keyboard.unknown
 key_key.ftbquests.gui_quest_panel.add_image:key.keyboard.unknown
 key_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown
-key_key.ftbteams.open_gui:key.keyboard.unknown
+key_key.ftbteams.open_gui:key.keyboard.f13
 key_accessories.key.open_accessories_screen:key.keyboard.h
 key_key.catchindicator.open_config:key.keyboard.unknown
 key_key.catchrate.toggle_hud:key.keyboard.p

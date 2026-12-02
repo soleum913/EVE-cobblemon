@@ -170,7 +170,7 @@ hash = "b713daada4df9353befa0b3bb7989c5a474eba97fe323833ac886ec7479ccd78"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "a6239520e73ac539e90d40763ebd9dc30b626d33c398cd497f0858a90d668ac9"
+hash = "bb59cbbde90c9c9c9978f5d2d240980b4fe9d7579221e9c6b156c0093676cd0c"
 
 [[files]]
 file = "config/entityculling.json"

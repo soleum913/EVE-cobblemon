@@ -766,8 +766,12 @@ file = "global_packs/required_resources/EVE_lang_ko.zip"
 hash = "30e4bde3c31baf41f2b434e73346298028ea0b41d6220b9b17162f5f94a89fe6"
 
 [[files]]
+file = "global_packs/required_resources/EVE_rct_skins.zip"
+hash = "d31c04ed24b0fd7155463767ecdec068d07df73b25eaf97861329731fa3afb58"
+
+[[files]]
 file = "global_packs/required_resources/EVE_resources.zip"
-hash = "265e6587d4d56a9777bb7e240a512eaf45ccf83e3eb0bffd44b3983f120f92c5"
+hash = "4f8bb58a7d3f111d8a4b0c55031eda6f6e13e66c1f2793889de7e822e3273a17"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
